@@ -1,0 +1,29 @@
+#Lab 2
+
+## What is an actor
+
+## Actor component 
+
+##Difference between pawn and Character
+
+##World 
+World is the top-level object representing a map in which Actors and components will exits and be rendered. Contain persisten level (Exp , health bar , inventory of player)
+
+##Game instances 
+
+## User Interface - game menus , head-up displays (HUD) and other elements drawn over the game screen.
+
+#Level Design 
+
+#Project setting : description , garbage collection , 
+
+# Press "END" key for snapping the object
+# press "ALt" while pressing the moving key to duplicate an element.
+
+##Blockout _Search 
+#Scrippting 
+#Lighting
+
+#Level Design Vs Game Design Vs Environment Art 
+##Ke principles in design 
+flow challenge reward clarity immersion
